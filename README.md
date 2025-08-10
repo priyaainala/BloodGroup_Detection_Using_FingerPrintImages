@@ -4,25 +4,17 @@ This project aims to predict a person's blood group by analyzing fingerprint ima
 
 Features
 Processes fingerprint images to detect unique patterns.
-
 Uses CNN for feature extraction and classification.
-
 Improves biometric health diagnostics by providing blood group predictions based on fingerprints.
 
 Technologies Used
 Python
-
 OpenCV (for image processing)
-
 TensorFlow / Keras or PyTorch (for CNN model development)
-
 NumPy, Pandas (for data handling)
 
 How It Works
 Collect fingerprint images labeled with blood group information.
-
 Preprocess images (resize, normalize, etc.).
-
 Train a CNN model to learn fingerprint features corresponding to blood groups.
-
 Use the trained model to predict blood groups from new fingerprint images.
